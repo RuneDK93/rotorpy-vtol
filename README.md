@@ -75,7 +75,7 @@ The scaffold script "examples/ppo_hover_train_vtol_navigation.py" is intended to
 Copyright © 2026 Danmarks Tekniske Universitet (DTU). The new contributions added in this fork are licensed under the MIT License (see LICENSE.md file).
 
 The project was made possible through funding from the Industry Fund, Denmark
-<p align="center"><img src="/media/IF.png" width="33%"/></p>
+<p align="center"><img src="/media/IF.png" width="15%"/></p>
 
 ---
 
