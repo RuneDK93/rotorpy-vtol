@@ -1,0 +1,74 @@
+The new additions made by rotorpy-vtol uses the following third-party libraries, with their direct licenses linked:
+
+1. NumPy 
+   BSD 3-Clause
+   https://github.com/numpy/numpy/blob/main/LICENSE.txt
+
+2. SciPy   
+   BSD 3-Clause
+   https://github.com/scipy/scipy/blob/main/LICENSE.txt
+
+3. Gymnasium 
+   MIT
+   https://github.com/Farama-Foundation/Gymnasium/blob/main/LICENSE
+
+4. Optuna 
+   MIT
+   https://github.com/optuna/optuna/blob/master/LICENSE
+
+5. scikit-learn
+   BSD 3-Clause
+   https://github.com/scikit-learn/scikit-learn/blob/main/COPYING
+
+6. rotorpy
+   MIT
+   https://github.com/spencerfolk/rotorpy/blob/main/LICENSE.md
+
+7. pandas
+   BSD 3-Clause
+   https://github.com/pandas-dev/pandas/blob/main/LICENSE
+
+8. matplotlib
+   PSF / BSD compatible
+   https://github.com/matplotlib/matplotlib/blob/main/LICENSE/LICENSE
+
+9. imageio
+   BSD 2-Clause 
+   https://github.com/imageio/imageio/blob/master/LICENSE
+
+10. pip
+   MIT
+   https://github.com/pypa/pip/blob/main/LICENSE.txt
+
+11. pyyaml
+   MIT
+   https://github.com/yaml/pyyaml/blob/main/LICENSE
+
+12. pytorch
+   BSD 3-Clause License
+   https://github.com/pytorch/pytorch/blob/main/LICENSE
+
+13. opt_einsum
+   MIT
+   https://github.com/dgasmith/opt_einsum/blob/main/LICENSE
+
+14. roma
+   BSD 3-Clause
+   https://github.com/naver/roma/blob/master/LICENSE
+
+15. tensorboard
+   Apache 2
+   https://github.com/tensorflow/tensorboard/blob/master/LICENSE
+
+16. filterpy
+   MIT
+   https://github.com/rlabbe/filterpy/blob/master/LICENSE
+
+17. torchdiffeq
+   MIT
+   https://github.com/rtqichen/torchdiffeq/blob/master/LICENSE
+
+18. timed_count
+   MIT
+   https://github.com/morefigs/timed-count/blob/main/LICENSE
+

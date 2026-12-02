@@ -1,0 +1,27 @@
+name: rotorpy-env
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=1.24
+  - scipy
+  - pandas
+  - matplotlib
+  - pyyaml
+  - gymnasium
+  - pytorch>=1.11
+  - opt_einsum
+  - pip:
+      - roma
+      - torchdiffeq
+      - stable-baselines3
+      - tensorboard
+      - pytest
+      - filterpy==1.4.5
+      - timed_count
+      - imageio      
+
+
