@@ -55,10 +55,18 @@ The scaffold script "examples/ppo_hover_train_vtol_navigation.py" is intended to
 7. vtol_energy/ (sub-directory with code to model energy usage for simple 2D VTOL missions.)
 
 
-# Extended file
+# Extended files
 1. rotorpy/utils/shapes.py (Added VTOL Visualization for the learning environments. This includes the visualizing the tilting rotors as well as thrust percentage bars and current tilt angle bars for each rotor.)
 2. rotorpy.learning.learning_utils -> added vtol randomization and handler.
 3. rotorpy/wind/default_winds.py/BatchedSinusoidWind -> small fix - updated wind handler
+
+# Removed files
+Removed 3 files included in the original Rotorpy directory due to conflicting licenses with existing modules in order to adopt MIT license.
+These are files using the third party dependencies cvxopt, tdqm and pymavlink. 
+These files are not used by any of the new VTOL scripts and tests.
+1. rotorpy/trajectories/minsnap.py (cvxopt)
+2. examples/parallel_data_collection.py (tqdm)
+3. rotorpy/vehicles/px4_multirotor.py (pymavlink)
 
 
 # Verification Scripts
