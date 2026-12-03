@@ -21,13 +21,13 @@ classifiers = [
     "Programming Language :: Python :: 3 :: Only",
 ]
 dependencies = [
-    'pyyaml',
-    'cvxopt',
+    'pyyaml', 
+    'cvxopt', # not used by rotorpy-vtol fork additions
     'matplotlib',
     'numpy>=1.24',
     'scipy',
     'pandas',
-    'tqdm',
+    'tqdm', # not used by rotorpy-vtol fork additions
     'gymnasium',
     'timed_count',    # Only for ardupilot sitl example
 ]
@@ -48,7 +48,7 @@ testing = [
     'filterpy == 1.4.5',
     'stable_baselines3',
     'foundation-policy==1.0.1',
-    'pymavlink',
+    'pymavlink', # not used by rotorpy-vtol fork additions
     'torch>=1.11.0',
     'torchdiffeq',
     'roma',
@@ -63,7 +63,7 @@ raptor = [
     'foundation-policy==1.0.1',
 ]
 px4 = [
-    'pymavlink',
+    'pymavlink', # not used by rotorpy-vtol fork additions
 ]
 all = [
     "torch>=1.11.0",
@@ -75,7 +75,7 @@ all = [
     "pytest",
     "filterpy == 1.4.5",
     "foundation-policy==1.0.1",
-    "pymavlink",
+    "pymavlink", # not used by rotorpy-vtol fork additions
 ]
 
 [project.urls]
