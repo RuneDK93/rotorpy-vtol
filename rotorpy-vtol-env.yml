@@ -1,4 +1,4 @@
-name: rotorpy-env
+name: rotorpy-vtol-env
 channels:
   - conda-forge
   - defaults
