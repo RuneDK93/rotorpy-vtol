@@ -3,7 +3,7 @@ RotorPY fork with new contributions for VTOL implementation. Made for a configur
 
 Gifs show training progression in 15 m/s wind field.
 
-<p align="center"><img src="/media/1Mio_VTOL_train.gif" width="32%"/><img src="/media/3Mio_VTOL_train.gif" width="32%"/><img src="/media/15Mio_VTOL_train.gif" width="32%"/></p>
+<p align="center"><img src="/media/3Mio_VTOL_train.gif" width="49%"/><img src="/media/15Mio_VTOL_train.gif" width="49%"/></p>
 
 The fork includes a new VTOL vehicle class under rotorpy/vehicles/vtol.py with associated parameters specified in rotorpy/vehicles/vtol_params.py. The drone control posibilities and aerodynamic forces are implemented in rotorpy/vehicles/vtol_class.py, while the drone parameters (weight, inertia, aerodynamic coefficients, ...) are specified in rotorpy/vehicles/vtol_params.py.
 
