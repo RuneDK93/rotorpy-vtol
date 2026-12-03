@@ -12,11 +12,11 @@ The fork also includes a VTOL learning environment in rotorpy/learning/vtol_envi
 Additionally, code for modelling energy consumption of an electric VTOL drone mission is included in the vtol_energy directory.
 
 # Usage
-To use first initialise the environment with the dependencies specified in file "rotorpy_env.yml".
+To use first initialise the environment with the dependencies specified in file "rotorpy-vtol-env.yml".
 
 Then activate it:
 
-$ conda activate rotorpy-env
+$ conda activate rotorpy-vtol-env
 
 Then add the drone configuration parameters in rotorpy/vehicles/vtol_params.py
 
