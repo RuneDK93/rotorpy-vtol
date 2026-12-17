@@ -37,7 +37,7 @@ The scaffold script "examples/ppo_hover_train_vtol_navigation.py" is intended to
 
 
 # Development Notes 
-1. The VTOL visualization has been implemtned with status control bars (i.e percent thrust and tilt angles) for VTOL hover traning, but not for navigation training, which is not tested yet. See the gif example.
+1. The VTOL visualization has been implemented with status control bars (i.e percent thrust and tilt angles) for VTOL hover traning, but not for navigation training, which is not tested yet. See the gif example.
 2. Navigation training somewhat works, but not fully. The reward function needs to be tuned. Currently the drone can reach the target position, but the distance between start and target is not large enough for the drone to need to transition from hover to flight mode. 
 3. Areodynamics: Wind drag is implemented in both the normal and batched VTOL class under rotorpy/vehicles/vtol.py
 4. Areodynamics: Elevator control and translational lift of the VTOL drone is implemented in the normal VTOL class, but NOT yet in the batched class for RL training. The normal VTOL Class version is used and can be tested with "examples/siumulate_vtol.py" script. Currently the drone can generate lift in foward flight, but only if parameter "C_L_0" is set high in rotorpy/vehicles/vtol_params.py. 
